@@ -23,7 +23,7 @@ COPY --from=docker.io/library/caddy:2.11.9-builder-alpine /usr/bin/xcaddy /usr/b
 RUN mkdir -p "${GOPATH}/src" "${GOPATH}/bin" \
     && chmod -R 1777 "${GOPATH}" \
     && apk add --no-cache \
-        nss-tools=3.133-r0
+        nss-tools=3.134-r0
 
 COPY rootfs /
 
